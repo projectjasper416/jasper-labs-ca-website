@@ -65,8 +65,8 @@ form.addEventListener('submit', async (event) => {
   } catch (error) {
     status.className = 'error';
     status.textContent = error.name === 'AbortError'
-      ? 'We couldn’t confirm your request was sent. Your details are still here. Please email contact@jasperlabs.in before retrying.'
-      : 'We couldn’t send your request. Your details are still here—please try again or email contact@jasperlabs.in.';
+      ? 'We couldn’t confirm your request was sent. Your details are still here. Please wait a few minutes before trying again.'
+      : 'We couldn’t send your request. Your details are still here—please try again in a few minutes.';
   } finally {
     clearTimeout(timer); sending = false; submit.disabled = false;
     submit.textContent = 'Request a free intro call';

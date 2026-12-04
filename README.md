@@ -14,7 +14,7 @@ A standalone, buildless landing page for Jasper Labs Canada. Source and deployab
 
 ## Contact
 
-Uses the existing Jasper Labs public EmailJS configuration and `contact@jasperlabs.in` recipient from the existing repository's main branch. Keep the current address until a Canadian mailbox is confirmed. Contact requests are not calendar bookings. Verify live delivery from the published origin and any EmailJS origin allowlist before public launch. No real test email was sent during this build.
+Uses the existing Jasper Labs public EmailJS configuration and `contact@jasperlabs.in` recipient from the existing repository's main branch. The current address is retained only as the delivery recipient; it is no longer displayed on the page. Keep this routing until a replacement mailbox is confirmed. Contact requests are not calendar bookings. Verify live delivery from the published origin and any EmailJS origin allowlist before public launch. No real test email was sent during this build.
 
 ## Local preview
 
