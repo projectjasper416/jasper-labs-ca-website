@@ -7,9 +7,10 @@ A standalone, buildless landing page for Jasper Labs Canada. Source and deployab
 - Audience: founders of newly established everyday Canadian businesses.
 - Main action: request a free introductory call.
 - Design: trusted advisor with independent studio character; existing Jasper logo and blue palette.
-- No client names, testimonials, invented metrics, or unverified specialist claims.
-- Founder background and imagery reused from the existing Jasper Labs website.
-- Security and post-quantum cryptography remain exploratory topics, not advertised specialisms.
+- Selected-client logos are included following the owner’s explicit confirmation. No invented testimonials, metrics, project details, or specialist credentials.
+- Homepage bio removed at the owner’s request. The original portrait asset remains available but is not displayed.
+- Post-quantum security, payment systems, and practical AI appear in an editorial “On our radar” section with external primary-source reading links. They are not presented as certified specialisms.
+- Canada–India presence section links to the existing Indian business site and identifies the owner-confirmed offshore operations.
 
 ## Contact
 
