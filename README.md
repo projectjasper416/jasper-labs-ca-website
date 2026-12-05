@@ -27,4 +27,13 @@ Run `python3 -m http.server 3190 --directory dist`.
 - Desktop and 390px mobile layout have no horizontal overflow; mobile form fields fit.
 - Isolated mocked contact checks passed for success payload, provider rejection, network error, timeout, whitespace-only name, and duplicate submission protection.
 
-This is a separate Site. The existing Indian site and GitHub repository were not changed. The custom jasperlabs.ca domain is not configured by this project.
+This is a separate Canadian Site, synchronized with the jasper-labs-ca-website GitHub repository. The existing Indian site is unchanged. The custom jasperlabs.ca domain is not configured by this project.
+
+## Privacy and AI assistants update — December 5, 2026
+
+- `dist/privacy.html` is linked from the contact form and footer. It identifies 11292057 Canada Inc., the founder-managed Zoho inbox, EmailJS delivery and potential cross-border processing, and vinaykolla@jasperlabs.ca for privacy requests.
+- Enquiries do not subscribe visitors to marketing; no marketing checkbox was added.
+- The owner agreed to delete unsuccessful enquiries from active records 12 months after the last meaningful contact, unless legally required longer. This requires a regular manual inbox review; the website does not automate mailbox deletion. Provider backups and logs follow provider retention processes.
+- Revisit the policy if hosting, email routing, inbox access, tracking, AI processing, or marketing practices change. The privacy contact is not a replacement delivery recipient.
+- The homepage now describes focused AI assistants for enquiries, follow-ups, and admin, with human approvals and a free intro call.
+- Verified desktop and 390px mobile layouts, privacy navigation and anchors, image loading, and absence of browser errors. Contact JavaScript remains unchanged from the latest main; no live email was sent for this content update.
