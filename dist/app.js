@@ -25,6 +25,27 @@ const form = document.getElementById('contact-form');
 const status = document.getElementById('form-status');
 const submit = form.querySelector('button[type="submit"]');
 let sending = false;
+const success = document.getElementById('form-success');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+function showSuccess(name, email) {
+  document.getElementById('success-name').textContent = ', ' + name.split(/\s+/)[0];
+  document.getElementById('success-email').textContent = email;
+  document.getElementById('success-email-line').hidden = !email;
+  form.style.minHeight = form.offsetHeight + 'px';
+  form.classList.add('is-sent');
+  success.hidden = false;
+  success.scrollIntoView({
+    behavior: reduceMotion.matches ? 'auto' : 'smooth',
+    block: success.offsetHeight < window.innerHeight - 56 ? 'center' : 'start'
+  });
+  document.getElementById('success-title').focus({ preventScroll: true });
+}
+document.getElementById('success-reset').addEventListener('click', () => {
+  success.hidden = true;
+  form.classList.remove('is-sent');
+  form.style.minHeight = '';
+  form.elements.name.focus();
+});
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
   if (sending || !form.reportValidity()) return;
@@ -60,8 +81,7 @@ form.addEventListener('submit', async (event) => {
     });
     if (!response.ok) throw new Error('Request not accepted');
     form.reset();
-    status.className = 'success';
-    status.textContent = 'Thank you. Your request has been sent. We’ll follow up by email to arrange a time.';
+    showSuccess(name, email);
   } catch (error) {
     status.className = 'error';
     status.textContent = error.name === 'AbortError'
