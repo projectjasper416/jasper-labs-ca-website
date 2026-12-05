@@ -31,7 +31,7 @@ This is a separate Canadian Site, synchronized with the jasper-labs-ca-website G
 
 ## Privacy and AI assistants update — December 5, 2026
 
-- `dist/privacy.html` is linked from the contact form and footer. It identifies 11292057 Canada Inc., the founder-managed Zoho inbox, EmailJS delivery and potential cross-border processing, and vinaykolla@jasperlabs.ca for privacy requests.
+- `dist/privacy.html` is linked from the contact form and footer. It identifies 11292056 Canada Inc., the founder-managed Zoho inbox, EmailJS delivery and potential cross-border processing, and vinaykolla@jasperlabs.ca for privacy requests.
 - Enquiries do not subscribe visitors to marketing; no marketing checkbox was added.
 - The owner agreed to delete unsuccessful enquiries from active records 12 months after the last meaningful contact, unless legally required longer. This requires a regular manual inbox review; the website does not automate mailbox deletion. Provider backups and logs follow provider retention processes.
 - Revisit the policy if hosting, email routing, inbox access, tracking, AI processing, or marketing practices change. The privacy contact is not a replacement delivery recipient.
