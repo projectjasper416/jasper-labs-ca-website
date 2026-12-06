@@ -40,4 +40,4 @@ This is a separate Canadian Site, synchronized with the jasper-labs-ca-website G
 
 ## Toronto imagery — December 6, 2026
 
-Added locally served, lazy-loaded Toronto photographs: a muted skyline in the Canada–India section and a faint architectural texture in the contact section. Source links and photographer credits are recorded in `dist/assets/toronto/SOURCES.md` and the Image credits page. Desktop and 390px mobile crops and text readability were checked; the form JavaScript and routing are unchanged.
+Added locally served, lazy-loaded Toronto photographs: a visible architectural photo below the contact invitation. The skyline was removed from the Canada–India section following review. Source links and photographer credits are recorded in `dist/assets/toronto/SOURCES.md` and the Image credits page. Desktop and 390px mobile crops and text readability were checked; the form JavaScript and routing are unchanged.
