@@ -37,3 +37,7 @@ This is a separate Canadian Site, synchronized with the jasper-labs-ca-website G
 - Revisit the policy if hosting, email routing, inbox access, tracking, AI processing, or marketing practices change. The privacy contact is not a replacement delivery recipient.
 - The homepage now describes focused AI assistants for enquiries, follow-ups, and admin, with human approvals and a free intro call.
 - Verified desktop and 390px mobile layouts, privacy navigation and anchors, image loading, and absence of browser errors. Contact JavaScript remains unchanged from the latest main; no live email was sent for this content update.
+
+## Toronto imagery — December 6, 2026
+
+Added locally served, lazy-loaded Toronto photographs: a muted skyline in the Canada–India section and a faint architectural texture in the contact section. Source links and photographer credits are recorded in `dist/assets/toronto/SOURCES.md` and the Image credits page. Desktop and 390px mobile crops and text readability were checked; the form JavaScript and routing are unchanged.
